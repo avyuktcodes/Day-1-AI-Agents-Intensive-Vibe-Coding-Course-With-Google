@@ -1,0 +1,6 @@
+{
+  "name": "Arcane Survivor",
+  "description": "A highly polished, full-stack dark fantasy bullet-hell survival arcade game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
